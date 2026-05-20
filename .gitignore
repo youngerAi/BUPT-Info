@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+.venv/
+build/
+dist/
+*.spec
+
+data/
+mail/.mail.env
+*.env
+
+# Keep only sanitized defaults in tools/api.config.
+# Put private backups outside this repository before publishing.
+*.bak
+*.backup
